@@ -1,0 +1,5 @@
+name: 'UI Icon Packs'
+type: module
+description: 'Provides custom SVG icon packs for Drupal.'
+package: Custom
+core_version_requirement: ^10 || ^11

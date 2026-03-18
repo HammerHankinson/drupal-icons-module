@@ -1,0 +1,44 @@
+teal_icons:
+  label: 'Teal Icons'
+  extractor: svg
+  config:
+    sources:
+      - icons/teal/*.svg
+  settings:
+    size:
+      title: "Size"
+      type: "integer"
+      default: 24
+  template: >-
+    <svg
+      {{ attributes
+        .setAttribute('aria-hidden', 'true')
+        .setAttribute('focusable', 'false')
+      }}
+    >
+      {{ content }}
+    </svg>
+
+services_icons:
+  label: 'Services Icons'
+  extractor: svg
+  config:
+    sources:
+      - icons/services/*.svg
+  settings:
+    size:
+      title: "Size"
+      type: "integer"
+      default: 24
+  template: >-
+    <svg
+      {{ attributes
+        .setAttribute('aria-hidden', 'true')
+        .setAttribute('focusable', 'false')
+      }}
+    >
+      {{ content }}
+    </svg>
+
+
+
